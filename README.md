@@ -19,7 +19,7 @@
 | 음식물쓰레기 하루 500g 이상 예측 (5겹 교차검증 AUC) | 식습관만 0.592 → 랜덤포레스트 0.750 |
 | 위험도 점수 | AUC 0.716, 등급별 500g 이상 비율 10.2% / 29.4% / 56.4% |
 
-![랜덤포레스트 변수 중요도](images/freshfit_importance.png)
+![랜덤포레스트 변수 중요도](freshfit_importance.png)
 
 랜덤포레스트 변수 중요도입니다. 상위 4개가 모두 장보기 습관입니다.
 
@@ -53,9 +53,9 @@
 | 파일 | 내용 |
 |---|---|
 | `FreshFit_analysis.ipynb` | 분석 노트북 (공개본, 실행 결과 포함) |
-| `docs/FreshFit_report.pdf` | 결과 보고서 |
-| `docs/FreshFit_slides.pdf` | 발표 자료 |
-| `images/` | README 그림 |
+| `FreshFit_report.pdf` | 결과 보고서 |
+| `FreshFit_slides.pdf` | 발표 자료 |
+| `freshfit_importance.png` | README 그림 |
 | `requirements.txt` | 필요한 패키지 |
 
 ## 공개본에서 바꾼 점
